@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "id": "8b8c",
+      "email": "Test@mail.com",
+      "name": "name@Test",
+      "password": "Test@password"
+    },
+    {
+      "id": "66ba",
+      "email": "asdasdsadas",
+      "name": "asdsad",
+      "password": "dsadsadsa"
+    },
+    {
+      "id": "1024",
+      "email": "Test1@gmail.com",
+      "name": "Test1",
+      "password": "Test1"
+    },
+    {
+      "id": "9744",
+      "email": "RouteTest1@mail.com",
+      "name": "RouteTest1",
+      "password": "RouteTest1"
+    },
+    {
+      "id": "321b",
+      "email": "Routestest2@mail.com",
+      "name": "Routestest2",
+      "password": "Routestest2"
+    }
+  ]
+}
