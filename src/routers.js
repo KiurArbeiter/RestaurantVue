@@ -1,4 +1,5 @@
 import Home from './components/home.vue';
+import LogIn from './components/LogIn.vue';
 import SignUp from './components/SignUp.vue';
 import {createRouter,createWebHistory} from 'vue-router';
 
@@ -11,7 +12,12 @@ const routes=[
 {
     name:'SignUp',
     component:SignUp,
-    path:'/sign-up'
+    path:'/signup'
+},
+{
+    name:'LogIn',
+    component:LogIn,
+    path:'/login'
 }
 ];
 

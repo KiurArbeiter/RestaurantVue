@@ -6,6 +6,9 @@
     <input type="email" v-model="email" placeholder="Email" />
     <input type="password" v-model="password" placeholder="Password" />
     <button v-on:click="register">Register</button>
+    <p>
+        <router-link to="/login">Log in</router-link>
+    </p>
 </div>
 </template>
 
@@ -31,12 +34,13 @@ export default {
 
             console.log(result);
             if (result.status === 201) {
-                localStorage.setItem("user-info", JSON.stringify(result.data)); //jätab useri meelde: inspect -> application -> local storage
-                this.$router.push({name: 'home'}); //suunab home lehele peale registreerimist
+                localStorage.setItem("user-info", JSON.stringify(result.data));
+                this.$router.push({name: 'home'});
             }
         }
     },
     mounted() {
+         //jätab useri meelde: inspect -> application -> local storage ja suunab kodulehele kui sisse logitud
         let user=localStorage.getItem("user-info");
         if (user) {
             this.$router.push({name: 'home'});
